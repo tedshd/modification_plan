@@ -2,10 +2,12 @@
 name: car-modification-plan
 description: >-
   Creates, expands, or restructures vehicle modification plan documents in Traditional Chinese
-  using the repository template. Use when adding a new car's modification plan, filling in factory
-  specs and history, adding or updating modification items (suspension, wheels, tires, brakes,
-  aero, wrap/paint, engine, etc.), or auditing an existing plan for consistency and Taiwan road
-  inspection compliance.
+  using the repository template, and provides helper scripts for wheel/tire fitment calculation
+  (ET/offset, spacers, inner/outer clearance, tire diameter and speedometer error) and 17-character
+  VIN decoding. Use when adding a new car's modification plan, decoding a VIN or OEM option list,
+  calculating or comparing wheel/tire/spacer specs, updating modification items (suspension,
+  wheels, tires, brakes, aero, wrap/paint, engine, etc.), or auditing an existing plan for
+  consistency and Taiwan road inspection compliance.
 ---
 
 # Vehicle Modification Plan Workflow

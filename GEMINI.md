@@ -12,4 +12,4 @@
 - **編輯同步**：修改任何改裝細項時，務必同步更新該檔案的「改裝方案 > 總覽」、合計金額，以及檔案頂部的 `最後更新` 日期。
 
 ## Skill 與範本
-- 新增車輛改裝規劃、補齊章節或全面檢視規格與驗車法規時，請使用 `car-modification-plan` skill（位於 `.agents/skills/car-modification-plan/SKILL.md`，完整範本位於 `.agents/skills/car-modification-plan/resources/template.md`）。
+- 新增車輛改裝規劃、補齊章節、查詢 VIN／整理原廠選配、計算輪圈與輪胎 Fitment（ET、墊片、外徑誤差），或全面檢視規格與驗車法規時，請使用 `car-modification-plan` skill（位於 `.agents/skills/car-modification-plan/SKILL.md`，完整範本位於 `.agents/skills/car-modification-plan/resources/template.md`）。
