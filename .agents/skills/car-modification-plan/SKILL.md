@@ -50,6 +50,9 @@ Follow this workflow when creating a new vehicle modification plan or making str
 
 ### 3. Add or Update Modification Sections
 - Place each item in its designated section (e.g., body panels in `車體`, splitters/diffusers in `空力套件`, wings in `尾翼`, intercoolers/oil coolers in `冷卻系統`, strut bars/braces in `車體強化`).
+- **Emphasize that budget and wheel fitment figures are estimates (以實際情況為主)**：
+  - **預算與費用（`規劃 > 預算`、`階段與時程`、`改裝方案 > 總覽` 及各細項）**：所有金額均須明確標示為**評估值／參考區間**，實際花費受零件報價、匯率運費、拆裝工時與實車狀況影響，需以店家實際報價與成交金額為主。
+  - **輪圈規格與 Fitment（`改裝方案 > 輪圈規格`、`輪胎` 及 `wheel_fitment.py` 結果）**：所有透過公式計算的 ET、內外側間隙、墊片厚度與外徑變化均須明確標示為**理論評估值**，實際安裝仍受輪圈爪型（卡鉗間隙 X-factor）、各廠牌輪胎實測斷面寬度、降低車高與外傾角（Camber）影響，訂購與安裝前務必以實車量測、卡鉗版型比對或實裝確認為主。
 - Check cross-system compatibility when proposing or recording parts:
   - **輪圈 × 輪胎 × 煞車 × 避震**：PCD、CB（是否需中心環）、ET 與輪拱間隙、外徑變化、卡鉗間隙。
   - **動力 × 傳動 × 冷卻**：引擎升級後離合器／變速箱承受度與散熱需求。

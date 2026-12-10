@@ -384,6 +384,11 @@ def format_report(data: dict) -> str:
         for w in data["warnings"]:
             lines.append(f"- {w}")
 
+    lines.append("")
+    lines.append(
+        "> 備註：以上數據為名義尺寸之理論評估值，實際安裝受輪圈爪型（卡鉗間隙）、各廠牌輪胎實測斷面寬度、車高與外傾角（Camber）影響，下單與施工前請以實車量測或試裝為主。"
+    )
+
     return "\n".join(lines)
 
 
