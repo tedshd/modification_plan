@@ -1,13 +1,13 @@
 ---
 name: car-modification-plan
 description: >-
-  Creates, expands, or restructures vehicle modification plan documents in Traditional Chinese
-  using the repository template, and provides helper scripts for wheel/tire fitment calculation
-  (ET/offset, spacers, inner/outer clearance, tire diameter and speedometer error) and 17-character
-  VIN decoding. Use when adding a new car's modification plan, decoding a VIN or OEM option list,
-  calculating or comparing wheel/tire/spacer specs, updating modification items (suspension,
-  wheels, tires, brakes, aero, wrap/paint, engine, etc.), or auditing an existing plan for
-  consistency and Taiwan road inspection compliance.
+  Creates, expands, or restructures Markdown (.md) vehicle modification plan files in Traditional
+  Chinese using the repository template, and provides helper scripts for wheel/tire fitment
+  calculation (ET/offset, spacers, inner/outer clearance, tire diameter and speedometer error) and
+  17-character VIN decoding. Use when adding a new car's modification plan, decoding a VIN or OEM
+  option list, calculating or comparing wheel/tire/spacer specs, updating modification items
+  (suspension, wheels, tires, brakes, aero, wrap/paint, engine, etc.), or auditing an existing
+  plan for consistency and Taiwan road inspection compliance.
 ---
 
 # Vehicle Modification Plan Workflow
@@ -33,9 +33,10 @@ Follow this workflow when creating a new vehicle modification plan or making str
 
 ## Steps
 
-### 1. Create or Locate the Plan File
+### 1. Create or Locate the Markdown Plan File
+- **Output format**: Always create or update the modification plan directly as a **Markdown (`.md`) file** (GitHub Flavored Markdown with the template's heading hierarchy, Markdown tables, and inline HTML comments `<!-- ... -->`) in the repository root — do not only output the plan in chat unless the user explicitly asks to discuss before writing a file.
 - Naming convention: `<brand>_<chassis_or_model>_<trim>[_<year>][_<market>].md`, lowercase with underscores (e.g., `bmw_e46_330ci.md`, `bmw_e36_318is_1993_jp.md`).
-- Store vehicle files in the repository root alongside any associated reference or mockup images (e.g., `bmw_e46_330ci.jpeg`).
+- Store vehicle `.md` files in the repository root alongside any associated reference or mockup images (e.g., `bmw_e46_330ci.jpeg`), embedding images via relative Markdown links (`![...](./image.jpeg)`).
 - If creating a new file, start from [template.md](./resources/template.md) and replace `<品牌> <車型> <年份>` in the title.
 
 ### 2. Populate Factory Specs & Background
