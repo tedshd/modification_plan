@@ -40,7 +40,11 @@ Follow this workflow when creating a new vehicle modification plan or making str
 
 ### 2. Populate Factory Specs & Background
 - Fill in `簡介`（車輛型號、歷史）and `規格`（原廠規格表、原廠配備）.
-- If exact market/trim/VIN-dependent details (e.g., color code, wheel width/ET, factory options, exact curb weight) are unconfirmed, note the uncertainty in an inline HTML comment (`<!-- ...請依實車/車檢證確認 -->`) rather than guessing.
+- **Verification requirement for `規格` and `原廠配備`**：
+  - Do **not** rely on memory alone for `規格` or `規格 > 原廠配備`. Actively verify specifications and standard/optional equipment via **official documentation or web search** (e.g., OEM brochures/spec sheets, official press releases, OEM parts catalogs such as RealOEM, VIN decoding via `vin_decode.py`, or authoritative automotive specification references).
+  - Match the exact **market, model year, and facelift/LCI version**（例如：台灣總代理／歐規／美規／日規、前期 vs 後期）, and note regional or standard differences (e.g., DIN vs EU curb weight, PS vs hp) in inline HTML comments when sources vary.
+  - Record the data sources under `配備來源`（例如：原廠型錄、官方規格表、VIN 解碼、網路公開規格資料）so the entries remain traceable.
+- If exact vehicle-specific details (e.g., color code, factory wheel width/ET, actual factory options, exact curb weight on registration) cannot be confirmed from official sources or depend on the individual car, note the uncertainty in an inline HTML comment (`<!-- ...請依實車/車檢證確認 -->`) rather than guessing.
 - Keep helpful template HTML comments on empty fields so the owner knows what to fill in later.
 
 ### 3. Add or Update Modification Sections
